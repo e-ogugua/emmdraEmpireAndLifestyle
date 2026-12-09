@@ -88,7 +88,7 @@ export default function Footer() {
                   <span className="text-gray-400">Emmanuel Chuka:</span>
                   <div className="text-white">
                     <a href="mailto:emmachuka@gmail.com" className="hover:text-blue-400">emmachuka@gmail.com</a> •
-                    <a href="https://linkedin.com/in/emmanuelogua" className="hover:text-blue-400 ml-1">LinkedIn</a>
+                    <a href="https://linkedin.com/in/emmanuelogugua" className="hover:text-blue-400 ml-1">LinkedIn</a>
                   </div>
                 </div>
                 <div className="text-xs">
