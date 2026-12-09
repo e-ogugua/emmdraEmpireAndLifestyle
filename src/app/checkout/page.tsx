@@ -265,7 +265,7 @@ export default function CheckoutPage() {
                         value={formData.name}
                         onChange={handleInputChange}
                         className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-brand-burnt-orange focus:border-brand-burnt-orange transition-all duration-200 bg-gray-50 focus:bg-white text-gray-800 placeholder-gray-500"
-                        placeholder="Enter your full name (e.g., John Doe)"
+                        placeholder="Enter your full name (e.g., Chioma Eze)"
                       />
                       <svg className="absolute right-3 top-3.5 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
@@ -285,7 +285,7 @@ export default function CheckoutPage() {
                         value={formData.email}
                         onChange={handleInputChange}
                         className="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-brand-burnt-orange focus:border-brand-burnt-orange transition-all duration-200 bg-gray-50 focus:bg-white text-gray-800 placeholder-gray-500"
-                        placeholder="your.email@example.com"
+                        placeholder="chioma.eze@gmail.com"
                       />
                       <svg className="absolute right-3 top-3.5 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
