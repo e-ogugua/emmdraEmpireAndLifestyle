@@ -230,7 +230,7 @@ export default function AboutPage() {
                       <h3 className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold text-green-900 mb-3 sm:mb-4 group-hover:text-green-800 transition-colors">Jun 2024 - Online Presence</h3>
                       <p className="text-gray-700 leading-relaxed text-sm sm:text-base md:text-lg font-medium max-w-md">
                         Expanded our digital footprint with a comprehensive website featuring shop, blog,
-                        and workshop bookings. Enhanced customer experience with seamless online shopping.
+                        and workshop bookings. Made it easier for customers to shop online.
                       </p>
                     </div>
                   </div>
@@ -340,7 +340,7 @@ export default function AboutPage() {
                   <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
                     Our story started in the vibrant city of Enugu, where two creative souls discovered
                     their shared passion for fashion, beauty, and family. What began as weekend crafting
-                    sessions evolved into a mission to empower families to express their unique style.
+                    sessions grew into a mission to help families express their own style.
                   </p>
                 </div>
 
@@ -420,7 +420,7 @@ export default function AboutPage() {
                     <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                   </svg>
                 </div>
-                <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-2 sm:mb-3 tracking-tight">Creativity Unleashed</h3>
+                <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-2 sm:mb-3 tracking-tight">Creativity</h3>
               </div>
               <p className="text-sm sm:text-base lg:text-lg text-gray-700 leading-relaxed text-center font-medium">
                 We believe everyone has a creative spark. Our DIY tutorials, styling tips, and workshops
@@ -490,7 +490,7 @@ export default function AboutPage() {
               </h2>
               <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-white/95 mb-8 sm:mb-10 lg:mb-12 max-w-4xl mx-auto leading-relaxed drop-shadow-xl font-medium">
                 Whether you&apos;re looking for the perfect outfit, want to learn a new craft,
-                or need styling advice — we&apos;re here to help you shine and express your unique creativity.
+                or need styling advice, we are here to help.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 lg:gap-8 justify-center mb-8 sm:mb-12 lg:mb-16">

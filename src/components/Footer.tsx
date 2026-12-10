@@ -29,7 +29,7 @@ export default function Footer() {
             </div>
             <p className="text-sm leading-relaxed">
               Your one-stop destination for fashion, creativity, and lifestyle.
-              Discover amazing products and unleash your creative potential with us.
+              Fashion, beauty and DIY ideas from Enugu.
             </p>
           </div>
 

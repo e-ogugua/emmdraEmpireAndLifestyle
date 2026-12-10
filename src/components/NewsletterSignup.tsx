@@ -77,13 +77,13 @@ export default function NewsletterSignup({
           </div>
         </div>
       ) : (
-        <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-4 justify-center max-w-lg mx-auto">
+        <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center max-w-lg mx-auto">
           <input
             type="email"
             placeholder="Enter your email address"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="flex-1 px-4 py-3 rounded-full text-gray-900 bg-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-white focus:border-white border-2 border-white/50 shadow-lg transition-all duration-300 hover:shadow-xl"
+            className="flex-1 min-w-0 sm:min-w-[10rem] px-4 py-3 rounded-full text-gray-900 bg-white placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-white focus:border-white border-2 border-white/50 shadow-lg transition-all duration-300 hover:shadow-xl"
             disabled={status === 'loading'}
           />
           <button

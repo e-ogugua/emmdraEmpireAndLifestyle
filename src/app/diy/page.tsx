@@ -185,7 +185,7 @@ export default function DIYPage() {
 
             <div className="space-y-4 sm:space-y-6">
               <p className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white leading-relaxed drop-shadow-lg">
-                <span className="text-white">Unleash your creativity</span>
+                <span className="text-white">Get creative</span>
                 <span className="text-white font-black"> with step-by-step DIY projects.</span>
               </p>
 

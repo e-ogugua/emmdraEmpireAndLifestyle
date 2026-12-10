@@ -17,7 +17,7 @@ const slides: Slide[] = [
     id: 1,
     image: '/images/heroSlide1image.png',
     title: 'Welcome to Emmdra',
-    subtitle: 'Your gateway to fashion, beauty, and lifestyle excellence',
+    subtitle: 'Fashion, beauty and lifestyle from Enugu',
     ctaText: 'Explore Our World',
     ctaLink: '/about'
   },
@@ -41,7 +41,7 @@ const slides: Slide[] = [
     id: 4,
     image: '/images/Slide2DiyProjectsAndCrafts.png',
     title: 'Create & Inspire',
-    subtitle: 'Unleash your creativity with our DIY projects and crafts',
+    subtitle: 'Try our DIY projects and crafts at home',
     ctaText: 'Start Creating',
     ctaLink: '/diy'
   },
@@ -169,7 +169,7 @@ export default function HeroCarousel() {
           <button
             key={index}
             onClick={() => goToSlide(index)}
-            className={`transition-all duration-500 ease-out rounded-full touch-manipulation shadow-md hover:shadow-lg hover:scale-125 group ${
+            className={`relative before:absolute before:-inset-y-4 before:-inset-x-1 before:content-[''] transition-all duration-500 ease-out rounded-full touch-manipulation shadow-md hover:shadow-lg hover:scale-125 group ${
               index === currentSlide
                 ? 'w-5 sm:w-6 md:w-8 lg:w-12 h-3 bg-white shadow-lg'
                 : 'w-3 h-3 bg-white/70 hover:bg-white/90 hover:shadow-lg'

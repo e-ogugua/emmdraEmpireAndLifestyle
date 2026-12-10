@@ -40,7 +40,7 @@ export default function Home() {
               At <strong className="text-brand-burnt-orange font-bold">Emmdra Empire</strong>, we believe every woman deserves to feel confident, beautiful, and inspired. Our curated collection brings together <strong className="text-brand-burnt-orange font-bold">authentic Nigerian fashion</strong>, <strong className="text-brand-vibrant-green font-bold">natural beauty solutions</strong>, and <strong className="text-brand-dark-teal font-bold">creative DIY projects</strong> that celebrate your unique journey.
             </p>
             <p className="text-responsive-lg text-gray-800 max-w-3xl mx-auto mb-responsive-12 drop-shadow-sm leading-relaxed">
-              Whether you&apos;re a busy professional looking for effortless style, a mom seeking natural beauty routines, or someone wanting to unleash their creative side — we&apos;ve got everything you need to live your most beautiful life, Nigerian style.
+              Whether you&apos;re a busy professional looking for effortless style, a mom seeking natural beauty routines, or someone who wants to get creative, we have something for you. Fashion, beauty and lifestyle, Nigerian style.
             </p>
 
             {/* Category Navigation - Quick access to main content areas */}
@@ -189,7 +189,7 @@ export default function Home() {
               Featured <span className="text-brand-dark-teal font-black">DIY Projects</span>
             </h2>
             <p className="text-responsive-lg text-brand-neutral-700 max-w-2xl mx-auto drop-shadow-sm">
-              Unleash your creativity with our step-by-step tutorials and craft ideas
+              Step-by-step tutorials and craft ideas to try at home
             </p>
           </div>
 
@@ -337,7 +337,7 @@ export default function Home() {
               id="capsule-wardrobe-professionals"
               title="Building a Capsule Wardrobe for Busy Professionals"
               image="/images/BuildingaCapsuleWardrobeforBusyProfessionals.png"
-              excerpt="Streamline your morning routine with a carefully curated professional wardrobe..."
+              excerpt="Simplify your mornings with a small set of work clothes that mix and match..."
               category="Lifestyle"
               link="/blog/capsule-wardrobe-professionals"
             />
