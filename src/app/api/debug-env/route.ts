@@ -1,7 +1,10 @@
-import { NextResponse } from 'next/server'
+import { NextRequest, NextResponse } from 'next/server'
+import { requireAdmin } from '@/lib/adminGuard'
 import { sendEmail, createEmailTemplate, createTextEmail } from '@/../lib/email'
 
-export async function GET() {
+export async function GET(request: NextRequest) {
+  const denied = requireAdmin(request)
+  if (denied) return denied
   try {
     // Test email configuration
     const testEmailSent = await sendEmail({

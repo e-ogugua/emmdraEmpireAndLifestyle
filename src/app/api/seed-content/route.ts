@@ -1,8 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { requireAdmin } from '@/lib/adminGuard'
 import { seedDIYTutorials } from '@/../lib/seed-diy'
 import { seedBlogPosts } from '@/../lib/seed-blogs'
 
 export async function GET(request: NextRequest) {
+  const denied = requireAdmin(request)
+  if (denied) return denied
   try {
     // Check if this is a development environment or if seeding is explicitly requested
     const { searchParams } = new URL(request.url)
